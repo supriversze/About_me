@@ -1,3 +1,5 @@
+bash grab.sh  # fetch runtime deps
+
 <img src="banner.png" alt="Banner" />
            Hey, I'm Supriya 👋  
 
